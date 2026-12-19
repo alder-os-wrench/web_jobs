@@ -1,0 +1,7 @@
+# alder-os-wrench/web_jobs
+*.bak
+build/
+.vscode/
+__pycache__/
+.venv/
+*.pyc
